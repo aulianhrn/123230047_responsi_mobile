@@ -74,7 +74,7 @@ class _DetailPageState extends State<DetailPage> {
           setState(() {});
         },
         child: Icon(
-          cartService.isCart(int.parse(data['id']))
+          cartService.isCart(data['id'])
               ? Icons.favorite
               : Icons.favorite_border,
           color: Colors.red,
